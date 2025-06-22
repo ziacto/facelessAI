@@ -11,3 +11,5 @@ __pycache__/
 
 # Mac system files
 .DS_Store
+config.bat
+node_modules
